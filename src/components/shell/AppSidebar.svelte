@@ -109,7 +109,7 @@
   <div
     class="mac-source-list-brand"
     data-tauri-drag-region
-    style="margin: 10px 8px 6px; padding: 8px 10px; border-radius: 12px; background: #0B0F14; display: flex; align-items: center; justify-content: center; min-height: 54px;"
+    style="margin: 10px 8px 6px; padding: 8px 4px; display: flex; align-items: center; justify-content: center; min-height: 54px;"
   >
     <img
       src="/bemo-logo.png"
