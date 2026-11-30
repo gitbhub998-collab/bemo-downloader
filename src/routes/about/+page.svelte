@@ -24,7 +24,7 @@
 
 <div class="about-overview">
     <header class="about-hero">
-        <img src="/icons/about-64.png" alt="" class="about-app-icon" width="64" height="64" draggable="false" />
+        <img src="/bemo-logo.png" alt="Bemo Downloader" class="about-app-logo" draggable="false" />
         <div class="about-identity">
             <div class="about-name-row">
                 <h1>Bemo Downloader</h1>
@@ -73,6 +73,14 @@
         align-items: flex-start;
         gap: var(--space-5);
         padding: var(--space-2) 0;
+    }
+
+    .about-app-logo {
+        height: 72px;
+        width: auto;
+        max-width: 300px;
+        object-fit: contain;
+        flex-shrink: 0;
     }
 
     .about-app-icon {

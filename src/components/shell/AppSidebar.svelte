@@ -106,6 +106,10 @@
 <aside class="mac-source-list" class:collapsed aria-label={$t("nav.section_primary")}>
   <div class="mac-source-list-drag" data-tauri-drag-region></div>
 
+  <div class="mac-source-list-brand" data-tauri-drag-region>
+    <img src="/bemo-logo.png" alt="Bemo Downloader" class="mac-brand-logo" draggable="false" />
+  </div>
+
   <nav class="mac-nav-section" aria-label={$t("nav.section_primary")}>
     {#each primaryNav as item (item.href)}
       {@render navLink(item)}
