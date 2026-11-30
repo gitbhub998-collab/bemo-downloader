@@ -4151,7 +4151,7 @@
       "capture_via_extension": "ດຶງຜ່ານສ່ວນຂະຫຍາຍ",
       "open_folder": "ເປີດໂຟລເດີ",
       "dir_label": "ໂຟລເດີ:",
-      "hint_use_extension": "ໃນເວັບໄຊໃດກໍໄດ້ທີ່ເຂົ້າສູ່ລະບົບແລ້ວ, ຄລິກໄອຄອນສ່ວນຂະຫຍາຍ libreget ໃນບຣາວເຊີຂອງທ່ານ. ຄຸກກີ້ຈະສະແດງຢູ່ນີ້ພາຍໃນບໍ່ເທົ່າໃດວິນາທີ.",
+      "hint_use_extension": "ໃນເວັບໄຊໃດກໍໄດ້ທີ່ເຂົ້າສູ່ລະບົບແລ້ວ, ຄລິກໄອຄອນສ່ວນຂະຫຍາຍ Bemo Downloader ໃນບຣາວເຊີຂອງທ່ານ. ຄຸກກີ້ຈະສະແດງຢູ່ນີ້ພາຍໃນບໍ່ເທົ່າໃດວິນາທີ.",
       "empty_title": "ຍັງບໍ່ມີຄຸກກີ້ຢູ່ນີ້",
       "empty_body": "ໃຊ້ສ່ວນຂະຫຍາຍບຣາວເຊີເພື່ອດຶງຄຸກກີ້ຈາກເວັບໄຊທີ່ທ່ານເຂົ້າສູ່ລະບົບຢູ່, ຫຼື ນຳເຂົ້າໄຟລ໌ດ້ວຍຕົນເອງ.",
       "status_fresh": "ຄຸກກີ້ໃໝ່",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "ຕິດຕໍ່ຫາພວກເຮົາໃນ discord:",
     "roadmap_community_issue": "ຫຼື ເປີດ issue ໃນ repository:",
     "tagline": "ດາວໂຫຼດທຸກຢ່າງ, ຈາກທຸກບ່ອນ.",
-    "credit": "Made by Belal Mohamed"
+    "credit": "Developer: Belal Mohamed"
   },
   "marketplace": {
     "title": "ຕະຫຼາດ",

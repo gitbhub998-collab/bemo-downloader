@@ -4151,7 +4151,7 @@
       "capture_via_extension": "Capturar via extensão",
       "open_folder": "Abrir pasta",
       "dir_label": "Pasta:",
-      "hint_use_extension": "Em qualquer site logado, clique no ícone da extensão libreget no canto do navegador. Os cookies aparecem aqui em segundos.",
+      "hint_use_extension": "Em qualquer site logado, clique no ícone da extensão Bemo Downloader no canto do navegador. Os cookies aparecem aqui em segundos.",
       "empty_title": "Nenhum cookie por aqui ainda",
       "empty_body": "Use a extensão do navegador pra capturar cookies do site onde você está logado, ou importe um arquivo manualmente.",
       "status_fresh": "Cookies recentes",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "me chama no discord:",
     "roadmap_community_issue": "ou abra uma issue no repositório:",
     "tagline": "Baixe qualquer coisa, de qualquer lugar.",
-    "credit": "Made by Belal Mohamed"
+    "credit": "Developer: Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",
