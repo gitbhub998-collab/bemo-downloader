@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader is designed for personal archival and offline study under international fair use and private copying principles. It only saves media your session can legitimately access and never bypasses DRM or paywalls. Downloaded material must not be redistributed or commercialized.",
     "responsibility_title": "user responsibility",
     "responsibility_text": "You are solely responsible for how you use Bemo Downloader and the files you save. Respect copyright holders and the terms of service of any site you access. Do not use this tool for unauthorized redistribution or commercial exploitation.",
-    "mascot_title": "mascot guidelines",
-    "mascot_text": "Bemo Downloader's penguin mascot and interface artwork are custom project assets. Community fan art and personal customizations are welcome. Mascot designs and official branding may not be used for commercial products or packaged into misleading third-party forks.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "license",
-    "license_text": "Bemo Downloader is open source and licensed under GPL-3.0, with full source code public on GitHub. The \"Bemo Downloader\" name, logomarks, and official mascot artwork are project assets reserved to identify authentic releases.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "star on GitHub",
     "star_description": "if you enjoy the project, leave a star!",
     "version": "version",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "reach out on discord:",
     "roadmap_community_issue": "or open an issue on the repository:",
     "tagline": "Download anything, from anywhere.",
-    "credit": "Made with love by OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",

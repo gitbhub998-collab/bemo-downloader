@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader 專為個人非商業存檔與離線學習設計，遵循國際著作權架構下的合理使用與私用複製原則。本工具僅儲存您當前連線工作階段有權存取的公開串流，絕不繞過任何數位權利管理 (DRM) 或付費驗證門檻。下載內容不得轉售或散布。",
     "responsibility_title": "使用者責任",
     "responsibility_text": "您對 Bemo Downloader 的使用方式以及儲存的檔案負全責。請尊重著作權所有者以及所存取網站的服務條款。嚴禁將本工具用於未經授權的散布或侵權商業行為。",
-    "mascot_title": "吉祥物準則",
-    "mascot_text": "Bemo Downloader 的企鵝吉祥物與介面美術資源為專案專屬視覺資產。歡迎社群進行同人創作與個人主題自訂。吉祥物形象與官方品牌不得用於商業販售或打包至具誤導性的第三方衍生版本中。",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "授權條款",
-    "license_text": "Bemo Downloader 為開源軟體，採用 GPL-3.0 授權，全部原始碼公開發布於 GitHub。「Bemo Downloader」名稱、標誌與吉祥物圖稿均為保留資產，用以識別正版官方發布版本。",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "在 GitHub 上加星",
     "star_description": "如果您喜歡這個專案，歡迎留下星星！",
     "version": "版本",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "可透過 Discord 聯絡：",
     "roadmap_community_issue": "或在專案儲存庫建立 Issue：",
     "tagline": "隨時隨地，下載一切。",
-    "credit": "由 OpenSelena 用心打造"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "插件市场",

@@ -64,7 +64,9 @@
     "createUpdaterArtifacts": false,
     "resources": {
       "../browser-extension/chrome/": "browser-extension/chrome/",
-      "../browser-extension/firefox/": "browser-extension/firefox/"
+      "../browser-extension/firefox/": "browser-extension/firefox/",
+      "../LICENSE": "LICENSE.txt",
+      "../NOTICE.md": "NOTICE.txt"
     },
     "icon": [
       "icons/32x32.png",

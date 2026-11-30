@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader 的个人使用受到巴西《刑法典》第 184 条第 4 款的支持，该条款规定：出于个人私用目的、单份复制、不以营利为目的的作品复制不构成犯罪。但这并不意味着你可以分发、转售或将下载的内容用于商业用途。民事领域的著作权法仍然适用。",
     "responsibility_title": "用户责任",
     "responsibility_text": "你（用户）对使用 Bemo Downloader 及通过其获取的内容负全责。请尊重著作权和各平台的服务条款。始终注明原创作者。不要将其用于任何非法或侵犯他人权利的商业用途。如果将内容用于教育目的，请注明来源。",
-    "mascot_title": "Loop 吉祥物使用指南",
-    "mascot_text": "Loop 是 Bemo Downloader 的吉祥物，一个会实时对你的下载做出反应的可爱小生物。为了保护 Loop，这里有一些规则：你可以自由创作 Loop 的同人画作，但不可将其设计或图稿用于商业用途、用于你自己的项目，或修改和重新分发项目中的原始图稿。",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "许可证",
-    "license_text": "Bemo Downloader 是开源软件，采用 GPL-3.0 许可证。源代码托管在 GitHub 上。「Bemo Downloader」名称、标志和 Loop 是项目商标，不受代码许可证约束。",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "在 GitHub 上加星",
     "star_description": "如果你喜欢这个项目，请给我们一个星标！",
     "version": "版本",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "在 Discord 上联系我们：",
     "roadmap_community_issue": "或在代码仓库中提交 Issue：",
     "tagline": "随时随地，下载一切。",
-    "credit": "由 OpenSelena 用心打造"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "插件市场",

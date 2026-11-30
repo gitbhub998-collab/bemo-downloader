@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader предназначен для личного архивирования и офлайн-изучения в рамках международных принципов добросовестного использования и исключений для частного копирования. Приложение сохраняет только медиафайлы, доступные в вашей текущей сессии, и не обходит DRM или платный доступ. Загруженные материалы не подлежат распространению или коммерциализации.",
     "responsibility_title": "ответственность пользователя",
     "responsibility_text": "Вы несёте единоличную ответственность за использование Bemo Downloader и сохраняемые файлы. Уважайте правообладателей и условия использования посещаемых сервисов. Не используйте этот инструмент для несанкционированного распространения или коммерческой эксплуатации.",
-    "mascot_title": "правила использования маскота",
-    "mascot_text": "Пингвин-маскот и графика интерфейса Bemo Downloader являются визуальными активами проекта. Фан-арт и пользовательские модификации приветствуются. Дизайн маскота и официальная символика не могут использоваться в коммерческих продуктах или в сомнительных форках третьих лиц.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "лицензия",
-    "license_text": "Bemo Downloader является открытым ПО под лицензией GPL-3.0, исходный код опубликован на GitHub. Название «Bemo Downloader», логотипы и графика маскота зарезервированы за проектом для идентификации официальных сборок.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "поставить звезду на GitHub",
     "star_description": "если вам нравится проект, поставьте звезду!",
     "version": "версия",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "свяжитесь с нами в Discord:",
     "roadmap_community_issue": "или откройте задачу в репозитории:",
     "tagline": "Скачивайте что угодно, откуда угодно.",
-    "credit": "Сделано с любовью OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Маркетплейс",

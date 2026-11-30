@@ -106,8 +106,18 @@
 <aside class="mac-source-list" class:collapsed aria-label={$t("nav.section_primary")}>
   <div class="mac-source-list-drag" data-tauri-drag-region></div>
 
-  <div class="mac-source-list-brand" data-tauri-drag-region>
-    <img src="/bemo-logo.png" alt="Bemo Downloader" class="mac-brand-logo" draggable="false" />
+  <div
+    class="mac-source-list-brand"
+    data-tauri-drag-region
+    style="margin: 10px 8px 6px; padding: 8px 10px; border-radius: 12px; background: #0B0F14; display: flex; align-items: center; justify-content: center; min-height: 54px;"
+  >
+    <img
+      src="/bemo-logo.png"
+      alt="Bemo Downloader"
+      class="mac-brand-logo"
+      draggable="false"
+      style="width: 100%; max-width: 152px; height: auto; object-fit: contain; user-select: none;"
+    />
   </div>
 
   <nav class="mac-nav-section" aria-label={$t("nav.section_primary")}>

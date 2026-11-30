@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader ຖືກອອກແບບມາເພື່ອການເກັບຮັກສາສ່ວນຕົວ ແລະ ການສຶກສາແບບອອບລາຍ ພາຍໃຕ້ຫຼັກການ fair use ແລະ ການສຳເນົາສ່ວນຕົວສາກົນ. ມັນບັນທຶກສະເພາະສື່ທີ່ສາມາດເຂົ້າເຖິງໄດ້ຢ່າງຖືກຕ້ອງ ແລະ ບໍ່ມີການຫຼີກລ່ຽງ DRM ຫຼື paywall. ຫ້າມນຳເນື້ອຫາທີ່ດາວໂຫຼດໄປແຈກຢາຍຕໍ່ ຫຼື ຫາຜົນປະໂຫຍດທາງການຄ້າ.",
     "responsibility_title": "ຄວາມຮັບຜິດຊອບຂອງຜູ້ໃຊ້",
     "responsibility_text": "ທ່ານເປັນຜູ້ຮັບຜິດຊອບພຽງຜູ້ດຽວຕໍ່ການນຳໃຊ້ Bemo Downloader ແລະ ໄຟລ໌ທີ່ທ່ານບັນທຶກ. ຈົ່ງເຄົາລົບເຈົ້າຂອງລິຂະສິດ ແລະ ເງື່ອນໄຂການໃຫ້ບໍລິການຂອງແຕ່ລະເວັບໄຊ. ຫ້າມໃຊ້ເຄື່ອງມືນີ້ເພື່ອການແຈກຢາຍໂດຍບໍ່ໄດ້ຮັບອະນຸຍາດ ຫຼື ລະເມີດລິຂະສິດ.",
-    "mascot_title": "ຄຳແນະນຳມາດສະຄອດ",
-    "mascot_text": "ມາສະຄອດເພນກວິນ ແລະ ພາບກຣາບຟິກຂອງ Bemo Downloader ເປັນຊັບສິນຂອງໂປຣເຈັກ. ຍິນດີຕ້ອນຮັບແຟນອາດ ແລະ ການປັບແຕ່ງຂອງຊຸມຊົນ. ຫ້າມນຳຮູບແບບມາສະຄອດ ແລະ ແບຣນໄປໃຊ້ເພື່ອການຄ້າ ຫຼື ໃນ fork ທີ່ຫຼອກລວງ.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "ລິຂະສິດການນຳໃຊ້",
-    "license_text": "Bemo Downloader ເປັນໂອເພັນຊອສ ພາຍໃຕ້ສັນຍາອະນຸຍາດ GPL-3.0 ໂດຍມີຊອສໂຄດສາທາລະນະໃນ GitHub. ຊື່ \"Bemo Downloader\", ໂລໂກ້ ແລະ ມາສະຄອດແມ່ນຊັບສິນທີ່ສະຫງວນໄວ້ເພື່ອລະບຸເວີຊັນແທ້.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "ໃຫ້ດາວໃນ GitHub",
     "star_description": "ຖ້າທ່ານມັກໂປຣເຈັກນີ້, ຊ່ວຍໃຫ້ດາວແດ່!",
     "version": "ເວີຊັນ",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "ຕິດຕໍ່ຫາພວກເຮົາໃນ discord:",
     "roadmap_community_issue": "ຫຼື ເປີດ issue ໃນ repository:",
     "tagline": "ດາວໂຫຼດທຸກຢ່າງ, ຈາກທຸກບ່ອນ.",
-    "credit": "ສ້າງດ້ວຍຄວາມຮັກໂດຍ OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "ຕະຫຼາດ",

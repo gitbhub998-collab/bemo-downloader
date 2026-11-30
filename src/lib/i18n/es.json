@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader está diseñado para archivo personal y estudio sin conexión bajo principios internacionales de uso legítimo y copia privada. Solo guarda medios accesibles para tu propia sesión y nunca elude DRM ni muros de pago. El contenido descargado no debe ser redistribuido ni comercializado.",
     "responsibility_title": "responsabilidad del usuario",
     "responsibility_text": "Eres el único responsable del uso que des a Bemo Downloader y de los archivos que guardes. Respeta los derechos de autor y los términos de servicio de los sitios a los que accedes. No uses esta herramienta para redistribución no autorizada o explotación comercial.",
-    "mascot_title": "directrices de la mascota",
-    "mascot_text": "El pingüino mascota y el arte de Bemo Downloader son activos del proyecto. El fan art y las personalizaciones de la comunidad son bienvenidos. Los diseños de la mascota y la marca oficial no pueden usarse para productos comerciales ni en forks engañosos de terceros.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "licencia",
-    "license_text": "Bemo Downloader es código abierto bajo licencia GPL-3.0, con código fuente público en GitHub. El nombre \"Bemo Downloader\", logotipos y arte de la mascota son activos reservados para identificar versiones auténticas.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "darle estrella en GitHub",
     "star_description": "¡si te gusta el proyecto, dale una estrella!",
     "version": "versión",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "habla con nosotros en discord:",
     "roadmap_community_issue": "o abre un issue en el repositorio:",
     "tagline": "Descarga lo que sea, desde donde sea.",
-    "credit": "Hecho con cariño por OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",

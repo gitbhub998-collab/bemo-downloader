@@ -83,7 +83,7 @@
   "home": {
     "more": "More download actions",
     "inspector_title": "Download options",
-    "hero_title": "Grab a link, get the file.",
+    "hero_title": "Paste a link. Get the file.",
     "paste": "Paste",
     "paste_empty": "Your clipboard has no link.",
     "submit": "Download this link",
@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader is designed for personal archival and offline study under international fair use and private copying principles. It only saves media your session can legitimately access and never bypasses DRM or paywalls. Downloaded material must not be redistributed or commercialized.",
     "responsibility_title": "User Responsibility",
     "responsibility_text": "You are solely responsible for how you use Bemo Downloader and the files you save. Respect copyright holders and the terms of service of any site you access. Do not use this tool for unauthorized redistribution or commercial exploitation.",
-    "mascot_title": "Mascot Guidelines",
-    "mascot_text": "The mascot and interface artwork that ship with Bemo Downloader come from the LibreGet project and remain its authors' assets. The LibreGet branding may not be used to present a modified build as an official LibreGet release.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build. The source code of the components it is built on is published with the project.",
     "license_title": "License",
-    "license_text": "Bemo Downloader is built on LibreGet, free software licensed under GPL-3.0, and its complete source code is published alongside every release. The LibreGet name, logomarks and mascot artwork belong to the LibreGet authors (OpenSelena).",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "Star on GitHub",
     "star_description": "Enjoying Bemo Downloader? Leave a star on GitHub!",
     "version": "Version",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "reach out on discord:",
     "roadmap_community_issue": "or open an issue on the repository:",
     "tagline": "Download anything, from anywhere.",
-    "credit": "Bemo Downloader · built on LibreGet by OpenSelena · GPL-3.0"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",

@@ -1086,11 +1086,17 @@
     <div class="home-stage">
       <div class="home-stage-inner">
         <div class="home-stage-hero" class:home-stage-hero--detecting={libreState.kind === "detecting"}>
-          <HomeHero
-            emotion={mascotEmotion}
-            stage
-            celebrate={mascotEmotion === "amazed" || addedNoticeActive}
+          <img
+            src="/bemo-logo.png"
+            alt="Bemo Downloader"
+            draggable="false"
+            style="width: min(460px, 68vw); max-height: 190px; height: auto; object-fit: contain; display: block; margin: 0 auto; user-select: none;"
           />
+          <h1
+            style="margin: 16px 0 0; text-align: center; font-size: clamp(20px, 2.3vw, 30px); font-weight: 700; letter-spacing: -0.01em; line-height: 1.2;"
+          >
+            {$t("home.hero_title")}
+          </h1>
         </div>
 
         <div class="home-mac-main">

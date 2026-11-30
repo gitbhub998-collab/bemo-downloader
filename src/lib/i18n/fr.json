@@ -4427,10 +4427,10 @@
     "legal_text": "Bemo Downloader est conçu pour l'archivage personnel et l'étude hors ligne dans le respect des principes internationaux d'utilisation équitable et d'exception de copie privée. Il sauvegarde uniquement les médias accessibles à votre propre session et ne contourne aucun DRM ni paywall. Le contenu téléchargé ne doit pas être redistribué ni commercialisé.",
     "responsibility_title": "responsabilité de l'utilisateur",
     "responsibility_text": "Vous êtes seul responsable de l'utilisation d'Bemo Downloader et des fichiers que vous conservez. Respectez les titulaires de droits d'auteur et les conditions d'utilisation des plateformes visitées. N'utilisez pas cet outil à des fins de redistribution non autorisée ou d'exploitation commerciale.",
-    "mascot_title": "directives de la mascotte",
-    "mascot_text": "Le manchot mascotte et les illustrations d'Bemo Downloader sont des éléments du projet. Le fan art et les personnalisations communautaires sont les bienvenus. Les designs de la mascotte et la marque officielle ne peuvent être utilisés pour des produits commerciaux ni empaquetés dans des forks trompeurs.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "licence",
-    "license_text": "Bemo Downloader est open source et distribué sous licence GPL-3.0, avec le code source public sur GitHub. Le nom « Bemo Downloader », les logos et les illustrations de la mascotte sont réservés pour identifier les versions authentiques.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "donner une étoile sur GitHub",
     "star_description": "si le projet vous plaît, laissez une étoile !",
     "version": "version",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "contactez-nous sur discord :",
     "roadmap_community_issue": "ou ouvrez une issue sur le dépôt :",
     "tagline": "Téléchargez tout, de partout.",
-    "credit": "Fait avec amour par OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",

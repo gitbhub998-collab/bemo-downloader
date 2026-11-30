@@ -4427,10 +4427,10 @@
     "legal_text": "Το Bemo Downloader έχει σχεδιαστεί για προσωπική αρχειοθέτηση και μελέτη εκτός σύνδεσης σύμφωνα με τις διεθνείς αρχές θεμιτής χρήσης και εξαίρεσης ιδιωτικής αντιγραφής. Αποθηκεύει μόνο δημόσια διαθέσιμα πολυμέσα της συνεδρίας σας και δεν παρακάμπτει DRM ή paywall. Απαγορεύεται η αναδιανομή ή η εμπορική εκμετάλλευση.",
     "responsibility_title": "ευθύνη του χρήστη",
     "responsibility_text": "Είστε αποκλειστικά υπεύθυνοι για τη χρήση του Bemo Downloader και τα αρχεία που αποθηκεύετε. Σεβαστείτε τα πνευματικά δικαιώματα και τους όρους χρήσης των ιστοτόπων που επισκέπτεστε. Μην χρησιμοποιείτε αυτό το εργαλείο για μη εξουσιοδοτημένη αναδιανομή.",
-    "mascot_title": "οδηγίες μασκότ",
-    "mascot_text": "Ο πιγκουίνος μασκότ και τα γραφικά του Bemo Downloader αποτελούν περιουσιακά στοιχεία του έργου. Το fan art και οι προσαρμογές της κοινότητας είναι ευπρόσδεκτα. Τα σχέδια και τα επίσημα σήματα δεν επιτρέπεται να χρησιμοποιούνται εμπορικά ή σε παραπλανητικά fork.",
+    "mascot_title": "Branding",
+    "mascot_text": "The Bemo Downloader name, logo and interface artwork identify this build.",
     "license_title": "άδεια χρήσης",
-    "license_text": "Το Bemo Downloader είναι λογισμικό ανοιχτού κώδικα υπό την άδεια GPL-3.0 με τον πηγαίο κώδικα στο GitHub. Το όνομα «Bemo Downloader», τα λογότυπα και τα σχέδια της μασκότ προστατεύονται για την αναγνώριση των επίσημων εκδόσεων.",
+    "license_text": "Bemo Downloader is free software licensed under GPL-3.0. The complete license text and the notices for the code it is built on ship with the application and are published with the source code.",
     "star_button": "αστερίσκος στο GitHub",
     "star_description": "αν σας αρέσει το έργο, αφήστε ένα αστέρι!",
     "version": "έκδοση",
@@ -4451,7 +4451,7 @@
     "roadmap_community_discord": "βρείτε μας στο discord:",
     "roadmap_community_issue": "ή ανοίξτε ένα θέμα (issue) στο αποθετήριο:",
     "tagline": "Κατεβάστε οτιδήποτε, από οπουδήποτε.",
-    "credit": "Φτιαγμένο με αγάπη από OpenSelena"
+    "credit": "Made by Belal Mohamed"
   },
   "marketplace": {
     "title": "Marketplace",
