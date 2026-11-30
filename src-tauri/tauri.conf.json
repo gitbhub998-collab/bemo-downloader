@@ -122,5 +122,6 @@
         ]
       }
     }
-  }
+  },
+  "mainBinaryName": "Bemo Downloader"
 }
