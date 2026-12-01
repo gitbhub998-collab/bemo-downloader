@@ -647,7 +647,7 @@ pub fn client_snippets(url: &str, token: &str) -> Vec<(String, String)> {
         ),
         (
             "Codex".into(),
-            format!("[mcp_servers.libreget]\nurl = \"{}\"\nhttp_headers = {{ Authorization = \"Bearer {}\" }}", url, token),
+            format!("[mcp_servers.bemo]\nurl = \"{}\"\nhttp_headers = {{ Authorization = \"Bearer {}\" }}", url, token),
         ),
     ]
 }

@@ -1354,7 +1354,7 @@ async fn spawn_download_inner(
                 &app,
                 item_id,
                 format!(
-                    "[libreget] using cached video info: platform={} title=\"{}\"",
+                    "[bemo] using cached video info: platform={} title=\"{}\"",
                     platform_name, i.title
                 ),
             );
@@ -1369,7 +1369,7 @@ async fn spawn_download_inner(
                 &app,
                 item_id,
                 format!(
-                    "[libreget] fetching video info: platform={} url={}",
+                    "[bemo] fetching video info: platform={} url={}",
                     platform_name, url
                 ),
             );
@@ -1424,7 +1424,7 @@ async fn spawn_download_inner(
                         &app,
                         item_id,
                         format!(
-                            "[libreget] video info fetched in {:.1}s: title=\"{}\"",
+                            "[bemo] video info fetched in {:.1}s: title=\"{}\"",
                             info_start.elapsed().as_secs_f64(),
                             i.title
                         ),
@@ -1436,7 +1436,7 @@ async fn spawn_download_inner(
                         &app,
                         item_id,
                         format!(
-                            "[libreget] failed fetching video info after {:.1}s: {}",
+                            "[bemo] failed fetching video info after {:.1}s: {}",
                             info_start.elapsed().as_secs_f64(),
                             e
                         ),
@@ -1460,7 +1460,7 @@ async fn spawn_download_inner(
                         &app,
                         item_id,
                         format!(
-                            "[libreget] video info timed out after {}s",
+                            "[bemo] video info timed out after {}s",
                             info_timeout_secs
                         ),
                     );
@@ -1824,7 +1824,7 @@ async fn spawn_download_inner(
         &app,
         item_id,
         format!(
-            "[libreget] starting download: platform={} title=\"{}\" url={}",
+            "[bemo] starting download: platform={} title=\"{}\" url={}",
             platform_name, log_title, url
         ),
     );
@@ -1841,7 +1841,7 @@ async fn spawn_download_inner(
             &app,
             item_id,
             format!(
-                "[libreget] running user-edited command ({} args), single attempt",
+                "[bemo] running user-edited command ({} args), single attempt",
                 argv.len()
             ),
         );
@@ -1890,7 +1890,7 @@ async fn spawn_download_inner(
                 &app,
                 item_id,
                 format!(
-                    "[libreget] download finished: path={} size={} bytes",
+                    "[bemo] download finished: path={} size={} bytes",
                     dl.file_path.to_string_lossy(),
                     dl.file_size_bytes
                 ),
@@ -1907,7 +1907,7 @@ async fn spawn_download_inner(
                         &app,
                         item_id,
                         format!(
-                            "[libreget] download reported success but output missing or empty: {}",
+                            "[bemo] download reported success but output missing or empty: {}",
                             dl.file_path.to_string_lossy()
                         ),
                     );
@@ -1952,7 +1952,7 @@ async fn spawn_download_inner(
                     Ok(path) => append_download_log(
                         &app,
                         item_id,
-                        format!("[libreget] wrote NFO sidecar: {}", path.to_string_lossy()),
+                        format!("[bemo] wrote NFO sidecar: {}", path.to_string_lossy()),
                     ),
                     Err(e) => tracing::warn!("NFO sidecar failed for '{}': {}", info.title, e),
                 }
@@ -2004,7 +2004,7 @@ async fn spawn_download_inner(
             append_download_log(
                 &app,
                 item_id,
-                format!("[libreget] download failed: {}", raw_err),
+                format!("[bemo] download failed: {}", raw_err),
             );
             let (category, hint) = libreget_core::core::errors::classify_download_error(&raw_err);
             let user_msg = if category != "unknown" {

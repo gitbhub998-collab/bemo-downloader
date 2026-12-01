@@ -309,7 +309,7 @@ fn record_command(
     display_parts.push(program_name.clone());
     display_parts.extend(redacted.iter().cloned());
     let display = super::shell_words::join(&display_parts);
-    log_hook::emit_log(id, &format!("[libreget] $ {display}"));
+    log_hook::emit_log(id, &format!("[bemo] $ {display}"));
     let rec = CommandRecord {
         program: program_name,
         args: redacted,
@@ -1346,7 +1346,7 @@ pub fn ytdlp_slots_available() -> usize {
 }
 
 /// Espera uma vaga para lançar um yt-dlp. A espera vai para o log do download
-/// (`[libreget] waiting for a yt-dlp slot`) para a demora ter explicação.
+/// (`[bemo] waiting for a yt-dlp slot`) para a demora ter explicação.
 pub async fn acquire_ytdlp_slot(what: &str) -> tokio::sync::OwnedSemaphorePermit {
     let sem = ytdlp_slots();
     if let Ok(permit) = sem.clone().try_acquire_owned() {
@@ -1358,7 +1358,7 @@ pub async fn acquire_ytdlp_slot(what: &str) -> tokio::sync::OwnedSemaphorePermit
     if let Some(id) = dl_id {
         log_hook::emit_log(
             id,
-            &format!("[libreget] waiting for a yt-dlp slot ({})", what),
+            &format!("[bemo] waiting for a yt-dlp slot ({})", what),
         );
     }
     let permit = sem
@@ -1371,7 +1371,7 @@ pub async fn acquire_ytdlp_slot(what: &str) -> tokio::sync::OwnedSemaphorePermit
         log_hook::emit_log(
             id,
             &format!(
-                "[libreget] yt-dlp slot acquired after {:.1}s",
+                "[bemo] yt-dlp slot acquired after {:.1}s",
                 waited.as_secs_f64()
             ),
         );
@@ -3942,7 +3942,7 @@ pub async fn download_video(
             if let Some(id) = log_hook::current_download_id() {
                 log_hook::emit_log(
                     id,
-                    "[libreget] the source is missing or broken; not retrying",
+                    "[bemo] the source is missing or broken; not retrying",
                 );
             }
             break;
@@ -6460,7 +6460,7 @@ mod e2e {
         let log = lines.lock().unwrap().clone();
         println!("--- log lines: {}", log.len());
         for l in log.iter().filter(|l| {
-            l.starts_with("[libreget] $")
+            l.starts_with("[bemo] $")
                 || l.contains("format(s)")
                 || l.contains("Total fragments")
                 || l.contains("Destination")
