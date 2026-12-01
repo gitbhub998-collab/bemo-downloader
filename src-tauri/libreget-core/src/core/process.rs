@@ -10,6 +10,16 @@ fn enhanced_path() -> Option<String> {
             #[allow(unused_mut)]
             let mut extra_dirs: Vec<String> = vec![bin_dir.display().to_string()];
 
+            // Tools shipped inside the installer sit next to the app binary.
+            // Spawning a bare "ffmpeg" has to find them, not just the ones
+            // the app downloaded into its data directory.
+            if let Some(dir) = std::env::current_exe()
+                .ok()
+                .and_then(|p| p.parent().map(|d| d.to_path_buf()))
+            {
+                extra_dirs.push(dir.display().to_string());
+            }
+
             #[cfg(target_os = "macos")]
             {
                 extra_dirs.push("/opt/homebrew/bin".into());

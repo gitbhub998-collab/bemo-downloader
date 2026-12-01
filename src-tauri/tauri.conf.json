@@ -6,7 +6,7 @@
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
-    "beforeBuildCommand": "pnpm build",
+    "beforeBuildCommand": "pnpm build && node scripts/fetch-bundled-tools.mjs",
     "frontendDist": "../build"
   },
   "app": {
@@ -67,7 +67,8 @@
       "../browser-extension/firefox/": "browser-extension/firefox/",
       "../LICENSE": "LICENSE.txt",
       "../NOTICE.md": "NOTICE.txt",
-      "binaries/yt-dlp.exe": "yt-dlp.exe"
+      "binaries/yt-dlp.exe": "yt-dlp.exe",
+      "binaries/ffmpeg.exe": "ffmpeg.exe"
     },
     "icon": [
       "icons/32x32.png",
