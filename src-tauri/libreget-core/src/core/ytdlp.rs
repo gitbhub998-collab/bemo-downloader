@@ -1470,6 +1470,20 @@ pub const VIDEO_INFO_PROCESS_TIMEOUT_SECS: u64 = 90;
 pub const YOUTUBE_VIDEO_INFO_TOTAL_TIMEOUT_SECS: u64 = 190;
 pub const DEFAULT_VIDEO_INFO_TOTAL_TIMEOUT_SECS: u64 = 110;
 
+/// yt-dlp shipped inside the installer, sitting next to the app binary.
+/// Wins over every download path: with it present the app needs no setup step
+/// and no network access on first run.
+pub fn bundled_ytdlp_path() -> Option<PathBuf> {
+    let dir = std::env::current_exe().ok()?.parent()?.to_path_buf();
+    let name = if cfg!(target_os = "windows") {
+        "yt-dlp.exe"
+    } else {
+        "yt-dlp"
+    };
+    let candidate = dir.join(name);
+    candidate.exists().then_some(candidate)
+}
+
 pub async fn find_ytdlp() -> Option<PathBuf> {
     let _timer_start = std::time::Instant::now();
     let bin_name = if cfg!(target_os = "windows") {
@@ -1500,6 +1514,14 @@ pub async fn find_ytdlp() -> Option<PathBuf> {
     if managed.exists() {
         tracing::debug!("[perf] find_ytdlp took {:?}", _timer_start.elapsed());
         return Some(managed);
+    }
+
+    // Shipped with the installer. Checked after the managed copy so a
+    // user-updated yt-dlp still wins, and before PATH so a stale system
+    // install never shadows the one we ship.
+    if let Some(bundled) = bundled_ytdlp_path() {
+        tracing::debug!("[perf] find_ytdlp took {:?}", _timer_start.elapsed());
+        return Some(bundled);
     }
 
     // Fall back to system PATH. Resolve to an absolute path so the cache

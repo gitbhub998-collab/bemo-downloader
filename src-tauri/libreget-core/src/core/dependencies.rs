@@ -123,6 +123,13 @@ fn override_name(tool: &str) -> &str {
     }
 }
 
+/// Binary shipped inside the installer, next to the app executable.
+pub fn bundled_tool_path(tool: &str) -> Option<PathBuf> {
+    let dir = std::env::current_exe().ok()?.parent()?.to_path_buf();
+    let candidate = dir.join(bin_name(tool));
+    candidate.exists().then_some(candidate)
+}
+
 pub async fn find_tool(tool: &str) -> Option<PathBuf> {
     find_tool_with_source(tool).await.map(|(path, _)| path)
 }
@@ -188,6 +195,13 @@ pub async fn find_tool_with_source(tool: &str) -> Option<(PathBuf, &'static str)
                 return Some((managed_path, "managed"));
             }
         }
+    }
+
+    // Shipped with the installer, next to the app executable. After the
+    // managed copy so a downloaded update still wins, before PATH so a stale
+    // system install never shadows it.
+    if let Some(bundled) = bundled_tool_path(tool) {
+        return Some((bundled, "bundled"));
     }
 
     // System PATH
