@@ -18,6 +18,7 @@
   import HomeHero from "$components/home/HomeHero.svelte";
   import HomeUrlBar from "$components/home/HomeUrlBar.svelte";
   import HomeInspector from "$components/home/HomeInspector.svelte";
+  import SupportedServices from "$components/services/SupportedServices.svelte";
   import VideoOrListChoice from "$components/home/VideoOrListChoice.svelte";
   import { videoOrListLink } from "$lib/home/video-or-list";
   import {
@@ -1097,6 +1098,7 @@
           >
             {$t("home.hero_title")}
           </h1>
+          <p class="home-hero-sub">{$t("home.hero_sub")}</p>
         </div>
 
         <div class="home-mac-main">
@@ -1190,6 +1192,37 @@
                 <path d="M12 8v4m0 4h.01" />
               </svg>
               <span class="feedback-text">{$t('librebox.unsupported')}</span>
+            </div>
+          {/if}
+
+          {#if libreState.kind === "idle"}
+            <div class="home-quick">
+              <div class="home-quick-actions">
+                <button type="button" class="home-quick-action" onclick={() => handleHomeMoreAction("batch")}>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
+                  <span>{$t("home.action_batch")}</span>
+                </button>
+                <button type="button" class="home-quick-action" onclick={() => handleHomeMoreAction("torrent")}>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5" /></svg>
+                  <span>{$t("home.action_torrent")}</span>
+                </button>
+                <button type="button" class="home-quick-action" onclick={() => handleHomeMoreAction("p2p")}>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z" /></svg>
+                  <span>{$t("home.action_p2p")}</span>
+                </button>
+                <button type="button" class="home-quick-action" onclick={() => handleHomeMoreAction("advanced")}>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6M12 19h8" /></svg>
+                  <span>{$t("home.action_advanced")}</span>
+                </button>
+              </div>
+              <p class="home-quick-note">{$t("home.value_first")}</p>
+              <div class="home-site-chips">
+                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/youtube.svg)"></span>YouTube</span>
+                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/facebook.svg)"></span>Facebook</span>
+                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/instagram.svg)"></span>Instagram</span>
+                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/tiktok.svg)"></span>TikTok</span>
+              </div>
+              <SupportedServices />
             </div>
           {/if}
 
@@ -1931,5 +1964,96 @@
     .feedback-spinner {
       animation-duration: 1.5s;
     }
+  }
+
+  .home-hero-sub {
+    margin: 10px 0 0;
+    text-align: center;
+    font-size: var(--text-md);
+    line-height: var(--leading-md);
+    color: var(--text-muted);
+    max-width: 540px;
+  }
+
+  .home-quick {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+    width: 100%;
+  }
+
+  .home-quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2);
+  }
+
+  .home-quick-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 30px;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-full);
+    border: none;
+    background: var(--fill-1);
+    color: var(--text-muted);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    cursor: pointer;
+    transition: background var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    .home-quick-action:hover {
+      background: var(--fill-2);
+      color: var(--text);
+    }
+  }
+
+  .home-quick-action:focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-ring-offset);
+  }
+
+  .home-quick-note {
+    margin: 0;
+    font-size: var(--text-sm);
+    color: var(--text-dim);
+    text-align: center;
+    max-width: 560px;
+    line-height: 1.5;
+  }
+
+  .home-site-chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .home-site-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 26px;
+    padding: 0 var(--space-3);
+    border-radius: var(--radius-full);
+    background: var(--fill-1);
+    color: var(--text-muted);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    user-select: none;
+  }
+
+  .home-site-chip-icon {
+    width: 14px;
+    height: 14px;
+    background: currentColor;
+    -webkit-mask: var(--glyph) center / contain no-repeat;
+    mask: var(--glyph) center / contain no-repeat;
   }
 </style>

@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "下载选项",
     "hero_title": "粘贴链接，拿到文件。",
+    "hero_sub": "来自 1,000+ 个网站的视频、音频、图片、课程和种子，直接保存到你的文件夹。无需账号，没有广告。",
     "action_batch": "一次粘贴多个链接",
     "action_torrent": "打开 .torrent 文件",
     "action_p2p": "把文件发给别人",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "在 Discord 上联系我们：",
     "roadmap_community_issue": "或在代码仓库中提交 Issue：",
     "tagline": "随时随地，下载一切。",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "开发者"
   },
   "marketplace": {
     "title": "插件市场",

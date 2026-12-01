@@ -2295,6 +2295,21 @@ fn detect_js_runtime() -> Option<String> {
         &[("node", "node"), ("deno", "deno"), ("bun", "bun")]
     };
 
+    // Bundled next to the app binary: the installer ships deno.exe there so
+    // YouTube works on a fresh machine with no runtime installed. Checked
+    // first so the shipped copy always wins.
+    if let Some(dir) = std::env::current_exe()
+        .ok()
+        .and_then(|p| p.parent().map(|d| d.to_path_buf()))
+    {
+        for &(runtime, bin) in runtimes {
+            let bundled = dir.join(bin);
+            if bundled.exists() {
+                return Some(format!("{}:{}", runtime, bundled.display()));
+            }
+        }
+    }
+
     // Try system PATH via `where` (Windows) or `which` (Unix).
     for &(runtime, bin) in runtimes {
         let finder = if cfg!(target_os = "windows") {

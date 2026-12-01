@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "Download options",
     "hero_title": "Bemo Downloader",
+    "hero_sub": "Vidéos, audio, images, cours et torrents depuis plus de 1 000 sites, enregistrés directement dans votre dossier. Sans compte, sans publicité.",
     "action_batch": "Many links at once",
     "action_torrent": "Open a .torrent file",
     "action_p2p": "Send a file to someone",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "contactez-nous sur discord :",
     "roadmap_community_issue": "ou ouvrez une issue sur le dépôt :",
     "tagline": "Téléchargez tout, de partout.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "Développé par"
   },
   "marketplace": {
     "title": "Marketplace",

@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "Параметры загрузки",
     "hero_title": "Вставьте ссылку — получите файл.",
+    "hero_sub": "Видео, аудио, изображения, курсы и торренты с более чем 1 000 сайтов — сразу в вашу папку. Без аккаунта и без рекламы.",
     "action_batch": "Много ссылок сразу",
     "action_torrent": "Открыть файл .torrent",
     "action_p2p": "Отправить файл кому-то",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "свяжитесь с нами в Discord:",
     "roadmap_community_issue": "или откройте задачу в репозитории:",
     "tagline": "Скачивайте что угодно, откуда угодно.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "Разработчик"
   },
   "marketplace": {
     "title": "Маркетплейс",

@@ -84,6 +84,7 @@
     "more": "More download actions",
     "inspector_title": "Download options",
     "hero_title": "Paste a link. Get the file.",
+    "hero_sub": "Video, audio, images, courses and torrents from 1,000+ sites, saved straight to your folder. No account, no ads.",
     "paste": "Paste",
     "paste_empty": "Your clipboard has no link.",
     "submit": "Download this link",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "reach out on discord:",
     "roadmap_community_issue": "or open an issue on the repository:",
     "tagline": "Download anything, from anywhere.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "Developed by"
   },
   "marketplace": {
     "title": "Marketplace",

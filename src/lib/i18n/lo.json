@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "ຕົວເລືອກການດາວໂຫຼດ",
     "hero_title": "ວາງລິ້ງ. ຮັບໄຟລ໌.",
+    "hero_sub": "ວິດີໂອ, ສຽງ, ຮູບພາບ, ຄอร์ສ ແລະ torrents ຈາກ 1,000+ ເວັບໄຊທ໌, ບັນທຶກລົງໂຟນເດີຂອງເຈົ້າໂດຍກົງ. ບໍ່ຕ້ອງມີບັນຊີ, ບໍ່ມີໂຄສະນາ.",
     "action_batch": "ຫຼາຍລິ້ງພ້ອມກັນ",
     "action_torrent": "ເປີດໄຟລ໌ .torrent",
     "action_p2p": "ສົ່ງໄຟລ໌ໃຫ້ຄົນອື່ນ",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "ຕິດຕໍ່ຫາພວກເຮົາໃນ discord:",
     "roadmap_community_issue": "ຫຼື ເປີດ issue ໃນ repository:",
     "tagline": "ດາວໂຫຼດທຸກຢ່າງ, ຈາກທຸກບ່ອນ.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "ພັດທະນາໂດຍ"
   },
   "marketplace": {
     "title": "ຕະຫຼາດ",

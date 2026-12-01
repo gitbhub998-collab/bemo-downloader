@@ -68,7 +68,8 @@
       "../LICENSE": "LICENSE.txt",
       "../NOTICE.md": "NOTICE.txt",
       "binaries/yt-dlp.exe": "yt-dlp.exe",
-      "binaries/ffmpeg.exe": "ffmpeg.exe"
+      "binaries/ffmpeg.exe": "ffmpeg.exe",
+      "binaries/deno.exe": "deno.exe"
     },
     "icon": [
       "icons/32x32.png",

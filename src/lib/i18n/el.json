@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "Download options",
     "hero_title": "Bemo Downloader",
+    "hero_sub": "Βίντεο, ήχος, εικόνες, μαθήματα και torrents από 1.000+ ιστότοπους, απευθείας στον φάκελό σας. Χωρίς λογαριασμό, χωρίς διαφημίσεις.",
     "action_batch": "Many links at once",
     "action_torrent": "Open a .torrent file",
     "action_p2p": "Send a file to someone",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "βρείτε μας στο discord:",
     "roadmap_community_issue": "ή ανοίξτε ένα θέμα (issue) στο αποθετήριο:",
     "tagline": "Κατεβάστε οτιδήποτε, από οπουδήποτε.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "Ανάπτυξη"
   },
   "marketplace": {
     "title": "Marketplace",

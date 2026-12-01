@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "Download options",
     "hero_title": "Bemo Downloader",
+    "hero_sub": "來自 1,000+ 個網站的影片、音訊、圖片、課程與種子，直接存進你的資料夾。免帳號，無廣告。",
     "action_batch": "Many links at once",
     "action_torrent": "Open a .torrent file",
     "action_p2p": "Send a file to someone",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "可透過 Discord 聯絡：",
     "roadmap_community_issue": "或在專案儲存庫建立 Issue：",
     "tagline": "隨時隨地，下載一切。",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "開發者"
   },
   "marketplace": {
     "title": "插件市场",

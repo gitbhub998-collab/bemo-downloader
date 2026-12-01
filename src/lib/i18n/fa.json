@@ -83,6 +83,7 @@
   "home": {
     "inspector_title": "گزینه‌های دانلود",
     "hero_title": "Bemo Downloader",
+    "hero_sub": "ویدیو، صدا، تصویر، دوره‌ها و تورنت از بیش از ۱٬۰۰۰ سایت، مستقیم در پوشهٔ شما ذخیره می‌شود. بدون حساب، بدون تبلیغات.",
     "action_batch": "Many links at once",
     "action_torrent": "Open a .torrent file",
     "action_p2p": "Send a file to someone",
@@ -4451,7 +4452,8 @@
     "roadmap_community_discord": "reach out on discord:",
     "roadmap_community_issue": "or open an issue on the repository:",
     "tagline": "Download anything, from anywhere.",
-    "credit": "Developer: Belal Mohamed"
+    "credit": "Developer: Belal Mohamed",
+    "developed_by": "توسعه‌دهنده"
   },
   "marketplace": {
     "title": "Marketplace",

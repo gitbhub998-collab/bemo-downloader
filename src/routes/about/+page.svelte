@@ -56,8 +56,10 @@
 
 
     <footer class="about-footer">
-        <hr class="separator" />
-        <p class="about-credit">{$t("about.credit")}</p>
+        <div class="about-dev-card">
+            <span class="about-dev-label">{$t("about.developed_by")}</span>
+            <span class="about-dev-name">Belal Mohamed</span>
+        </div>
     </footer>
 </div>
 
@@ -205,6 +207,38 @@
         line-height: var(--leading-xs);
         color: var(--text-muted);
         margin: 0;
+    }
+
+    .about-dev-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: var(--space-4) var(--space-5);
+        background: var(--surface);
+        border-radius: var(--radius-lg);
+        box-shadow: inset 0 0 0 var(--hairline) var(--content-border);
+        width: fit-content;
+    }
+
+    .about-dev-label {
+        font-size: var(--text-xs);
+        font-weight: 600;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--text-dim);
+    }
+
+    .about-dev-name {
+        font-family: var(--font-display);
+        font-size: var(--text-xl);
+        line-height: var(--leading-xl);
+        font-weight: 700;
+        letter-spacing: var(--track-tight);
+        background: linear-gradient(120deg, #00b4f0 0%, #0070f0 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
     }
 
     .about-watermark {
