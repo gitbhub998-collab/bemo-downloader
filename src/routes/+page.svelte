@@ -1217,10 +1217,10 @@
               </div>
               <p class="home-quick-note">{$t("home.value_first")}</p>
               <div class="home-site-chips">
-                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/youtube.svg)"></span>YouTube</span>
-                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/facebook.svg)"></span>Facebook</span>
-                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/instagram.svg)"></span>Instagram</span>
-                <span class="home-site-chip"><span class="home-site-chip-icon" style:--glyph="url(/brands/tiktok.svg)"></span>TikTok</span>
+                <span class="home-site-chip"><img class="home-site-chip-icon" src="/brands/youtube.svg" alt="" />YouTube</span>
+                <span class="home-site-chip"><img class="home-site-chip-icon" src="/brands/facebook.svg" alt="" />Facebook</span>
+                <span class="home-site-chip"><img class="home-site-chip-icon" src="/brands/instagram.svg" alt="" />Instagram</span>
+                <span class="home-site-chip"><img class="home-site-chip-icon" src="/brands/tiktok.svg" alt="" />TikTok</span>
               </div>
               <SupportedServices />
             </div>
@@ -2050,10 +2050,9 @@
   }
 
   .home-site-chip-icon {
-    width: 14px;
-    height: 14px;
-    background: currentColor;
-    -webkit-mask: var(--glyph) center / contain no-repeat;
-    mask: var(--glyph) center / contain no-repeat;
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+    display: block;
   }
 </style>
