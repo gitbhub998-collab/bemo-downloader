@@ -28,9 +28,13 @@ const BIN_DIR = "src-tauri/binaries";
 const FFMPEG_ZIP =
   "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip";
 const DENO_ZIP =
-  "https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip";
-const DENO_SHA =
-  "https://github.com/denoland/deno/releases/latest/download/deno-x86_64-pc-windows-msvc.zip.sha256sum";
+  "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip";
+// Pinned with the version: verified against deno's published checksum for
+// v2.9.8. A pinned pair keeps the build reproducible and needs no second
+// request for the checksum file, which the runner intermittently rejects.
+
+const DENO_SHA256 =
+  "CBA84B26E0DF5AE7F74FC66B86A95B866872A86292EBD84FA1E959927EDD93BF";
 
 async function download(url, dest) {
   const res = await fetch(url, { redirect: "follow" });
@@ -116,16 +120,9 @@ async function fetchDeno() {
   console.log("[bundled-tools] fetching deno");
   const size = await download(DENO_ZIP, zip);
 
-  // The published checksum file is not sha256sum format; the hash is the only
-  // long hex token in it.
-  const res = await fetch(DENO_SHA, { redirect: "follow" });
-  if (!res.ok) throw new Error(`download failed: HTTP ${res.status} for ${DENO_SHA}`);
-  const text = await res.text();
-  const expected = (text.match(/[0-9a-fA-F]{64}/) || [])[0];
-  if (!expected) throw new Error("no sha256 found in deno checksum file");
   const actual = await sha256(zip);
-  if (actual !== expected.toUpperCase()) {
-    throw new Error(`deno checksum mismatch: expected ${expected}, got ${actual}`);
+  if (actual !== DENO_SHA256) {
+    throw new Error(`deno checksum mismatch: expected ${DENO_SHA256}, got ${actual}`);
   }
   console.log(`[bundled-tools] deno zip ${size} bytes, checksum ok, extracting`);
 
