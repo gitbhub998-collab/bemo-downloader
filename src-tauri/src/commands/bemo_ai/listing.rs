@@ -157,6 +157,24 @@ fn tiktok_permalink(meta: &Value) -> Option<String> {
     Some(format!("https://www.tiktok.com/@{}/video/{}", user, id))
 }
 
+fn facebook_permalink(meta: &Value) -> Option<String> {
+    let id = id_field(meta, "id").or_else(|| id_field(meta, "first_photo_id"))?;
+    let subcategory = str_field(meta, &["subcategory"])
+        .unwrap_or_default()
+        .to_ascii_lowercase();
+    let ext = str_field(meta, &["extension"])
+        .unwrap_or_default()
+        .to_ascii_lowercase();
+    let is_video =
+        matches!(ext.as_str(), "mp4" | "mov" | "webm" | "m4v") || subcategory.contains("video");
+
+    if is_video {
+        Some(format!("https://www.facebook.com/watch/?v={id}"))
+    } else {
+        Some(format!("https://www.facebook.com/photo.php?fbid={id}"))
+    }
+}
+
 /// Reads the "-J" (dump JSON, resolved, no download) output of the engine and groups
 /// the file messages by post permalink, keeping the order they first appear.
 /// Splits engine output into its records. The "-J" dump is one JSON array, printed
@@ -211,6 +229,12 @@ pub fn parse_listing(stdout: &str, platform: &str) -> Vec<ListedPost> {
                     Some(url) => url,
                     None => continue,
                 },
+                None if platform.eq_ignore_ascii_case("facebook") => {
+                    match facebook_permalink(meta) {
+                        Some(url) => url,
+                        None => continue,
+                    }
+                }
                 None => continue,
             },
         };
@@ -247,7 +271,7 @@ pub fn parse_listing(stdout: &str, platform: &str) -> Vec<ListedPost> {
             entry.date = str_field(meta, &["date"]);
         }
         if entry.thumbnail.is_none() {
-            entry.thumbnail = str_field(meta, &["display_url", "thumbnail_url"]);
+            entry.thumbnail = str_field(meta, &["display_url", "thumbnail_url", "url"]);
         }
     }
 
@@ -560,6 +584,43 @@ mod tests {
         assert_eq!(posts.len(), 2);
         assert!(posts[0].has_video && !posts[0].has_photo);
         assert!(posts[1].has_photo && !posts[1].has_video);
+    }
+
+    #[test]
+    fn reads_facebook_gallery_dl_metadata_without_post_url() {
+        let records = serde_json::json!([
+            [2, {"username": "CBC Now", "category": "facebook"}],
+            [3, "https://cdn.example/photo-a.png", {
+                "id": "1725868495861573",
+                "subcategory": "photos",
+                "extension": "png",
+                "caption": "First post",
+                "date": "2026-12-06 08:00:05",
+                "url": "https://cdn.example/photo-a.png"
+            }],
+            [3, "https://cdn.example/video-b.mp4", {
+                "id": "1725868495861574",
+                "subcategory": "videos",
+                "extension": "mp4",
+                "caption": "First video"
+            }]
+        ]);
+        let posts = parse_listing(&serde_json::to_string_pretty(&records).unwrap(), "Facebook");
+        assert_eq!(posts.len(), 2);
+        assert_eq!(
+            posts[0].permalink,
+            "https://www.facebook.com/photo.php?fbid=1725868495861573"
+        );
+        assert!(posts[0].has_photo);
+        assert_eq!(
+            posts[0].thumbnail.as_deref(),
+            Some("https://cdn.example/photo-a.png")
+        );
+        assert_eq!(
+            posts[1].permalink,
+            "https://www.facebook.com/watch/?v=1725868495861574"
+        );
+        assert!(posts[1].has_video);
     }
 
     #[test]

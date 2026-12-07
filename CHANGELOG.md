@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.11
+
+- Bemo AI: Facebook profile videos and photos now list correctly in Choose items. Listing also reads Facebook post ids and CDN thumbnails returned by gallery-dl instead of depending only on post permalink fields.
+
 ## 1.0.10
 
 - Bemo AI: the Facebook Videos list no longer stays on "Loading posts". The whole result is read, a Facebook login wall or other page error shows the load-failed message instead of an empty account, and a read longer than 10 minutes is stopped.
